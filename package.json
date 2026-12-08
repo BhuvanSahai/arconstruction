@@ -1,0 +1,11 @@
+{
+  "name": "ar-construction-consultant",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Multi-page architecture, engineering, and construction website for AR Construction & Consultant",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs"
+  }
+}
