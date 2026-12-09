@@ -10,11 +10,11 @@ export const SITE_INFO = {
   phoneDisplay: '+91 8579904446',
   phoneHref: 'tel:+918579904446',
   whatsappHref: 'https://wa.me/918579904446',
-  email: 'arconstructionconsultant@gmail.com',
-  emailHref: 'mailto:arconstructionconsultant@gmail.com',
-  address: 'Pillere No. 108, Parsa Bazar, Near SBI Bank, India',
+  email: 'arconstruction1810@gmail.com',
+  emailHref: 'mailto:arconstruction1810@gmail.com',
+  address: 'Pillar No. 108, Parsa Bazar, Near SBI Bank, India',
   mapsHref:
-    'https://www.google.com/maps/search/?api=1&query=Pillere+No.+108,+Parsa+Bazar,+Near+SBI+Bank,+India',
+    'https://www.google.com/maps/search/?api=1&query=Pillar+No.+108,+Parsa+Bazar,+Near+SBI+Bank,+India',
   officeHours: 'Monday – Saturday: 9:30 AM – 7:00 PM',
 };
 
